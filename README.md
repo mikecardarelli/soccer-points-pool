@@ -1,3 +1,3 @@
 # Soccer Points Pool
 
-Live: https://pointspool.soccer/
+Live: mikecardarelli.github.io/soccer-points-pool/
